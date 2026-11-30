@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "herobrian",
+  "version": "0.1.0",
+  "name": "You were supposed to be a Hero Brian",
+  "description": "This would provide me with the soul of a bnuuy.",
+  "authors": ["Yan"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.yan.herobrian.HerobrianMod"],
+    "client": ["com.yan.herobrian.client.HerobrianModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
